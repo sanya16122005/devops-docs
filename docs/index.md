@@ -9,4 +9,4 @@ Actions.
 4. GitHub Pages публикует артефакт сборки.
 Адрес будущего сайта: `https://sanya16122005.github.io/devops-docs/`.
 
-[Раздел эксплуатации](missing-runbook.md)
+[Раздел эксплуатации](runbook.md)
