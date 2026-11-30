@@ -11,4 +11,3 @@ Actions.
 
 [Раздел эксплуатации](runbook.md)
 
-[Контрольная битая ссылка](missing-section.md)
