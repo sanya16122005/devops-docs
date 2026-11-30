@@ -10,3 +10,5 @@ Actions.
 Адрес будущего сайта: `https://sanya16122005.github.io/devops-docs/`.
 
 [Раздел эксплуатации](runbook.md)
+
+[Контрольная битая ссылка](missing-section.md)
